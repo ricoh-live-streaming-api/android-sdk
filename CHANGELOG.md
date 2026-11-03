@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v4.7.1
+* SDK 修正
+  * 適応的送信モード設定後に意図したビットレートが出ないことがある問題を修正しました
+
 ## v4.7.0
 * API 変更
   * [changeAdaptiveSendingMode()](https://livestreaming.ricoh/docs/clientsdk-api-external-specification/#changeadaptivesendingmode) のメディア制御を最適化しました
