@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v4.8.0
+* API 変更
+  * Camera2VideoCapturer に映像の回転角度を設定する setVideoFrameRotationAngle() を追加しました
+* SDK 修正
+  * ウェアラブルグラス（VUZIX M400）で、写真撮影時にカメラのズーム値が反映されない問題を修正しました
+
 ## v4.7.1
 * SDK 修正
   * 適応的送信モード設定後に意図したビットレートが出ないことがある問題を修正しました
